@@ -1,0 +1,13 @@
+{
+  "Profiles": [
+    {
+      "Name": "Neovim",
+      "Guid": "nvim-config-nerd-font-profile",
+      "Normal Font": "JetBrainsMonoNFM-Regular 14",
+      "Non Ascii Font": "JetBrainsMonoNFM-Regular 14",
+      "Use Non-ASCII Font": false,
+      "Option Key Sends": 2,
+      "Right Option Key Sends": 2
+    }
+  ]
+}
